@@ -1,0 +1,77 @@
+import type { Config } from "tailwindcss";
+import forms from "@tailwindcss/forms";
+import containerQueries from "@tailwindcss/container-queries";
+
+const config: Config = {
+  content: [
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        "error-container": "#ffdad6",
+        "on-primary-fixed-variant": "#42474e",
+        "outline-variant": "#c6c6cb",
+        "surface-dim": "#d8dadc",
+        "on-tertiary-container": "#c76c00",
+        "surface-container-high": "#e6e8ea",
+        "surface-variant": "#e0e3e5",
+        "surface-container-lowest": "#ffffff",
+        "on-secondary": "#ffffff",
+        "surface-tint": "#5a5f66",
+        "primary-fixed": "#dee3eb",
+        "surface-container-low": "#f2f4f6",
+        "surface-container": "#eceef0",
+        "secondary": "#006e23",
+        "on-error-container": "#93000a",
+        "surface-bright": "#f8f9fb",
+        "tertiary-fixed": "#ffdcc3",
+        "on-secondary-fixed": "#002106",
+        "tertiary": "#000000",
+        "inverse-surface": "#2d3133",
+        "surface-container-highest": "#e0e3e5",
+        "secondary-fixed": "#97f999",
+        "background": "#f8f9fb",
+        "on-primary-container": "#7f848b",
+        "secondary-container": "#97f999",
+        "on-secondary-fixed-variant": "#005319",
+        "on-tertiary-fixed-variant": "#6e3900",
+        "on-background": "#191c1e",
+        "inverse-on-surface": "#eff1f3",
+        "on-surface": "#191c1e",
+        "on-surface-variant": "#45474b",
+        "primary": "#000000",
+        "surface": "#f8f9fb",
+        "on-tertiary": "#ffffff",
+        "error": "#ba1a1a",
+        "on-tertiary-fixed": "#2f1500",
+        "outline": "#76777b",
+        "on-error": "#ffffff",
+        "on-primary-fixed": "#171c22",
+        "on-secondary-container": "#047527",
+        "tertiary-container": "#2f1500",
+        "primary-fixed-dim": "#c2c7cf",
+        "secondary-fixed-dim": "#7bdb80",
+        "tertiary-fixed-dim": "#ffb77d",
+        "inverse-primary": "#c2c7cf",
+        "primary-container": "#171c22",
+        "on-primary": "#ffffff",
+      },
+      fontFamily: {
+        headline: ["var(--font-space-grotesk)", "sans-serif"],
+        body: ["var(--font-manrope)", "sans-serif"],
+        label: ["var(--font-inter)", "sans-serif"],
+      },
+      borderRadius: {
+        DEFAULT: "0.5rem",
+        lg: "0.75rem",
+        xl: "1rem",
+        full: "9999px",
+      },
+    },
+  },
+  plugins: [forms, containerQueries],
+};
+
+export default config;

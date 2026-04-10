@@ -20,5 +20,8 @@
   "workspaces": [
     "apps/*",
     "packages/*"
-  ]
+  ],
+  "dependencies": {
+    "@altrugenix/ui": "^1.0.0-alpha.2"
+  }
 }
